@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BBC Bangla | Home</title>
+    <!-- Tailwind & DaisyUI cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Tailwind & DaisyUI cdn -->
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bg-red-600 py-4 pl-14">
+        <figure class="max-w-7xl mx-auto px-5">
+          <img class="invert" src="./assets/logo.svg" alt="" />
+        </figure>
+      </div>
+      <nav class="border-b border-gray-200 shadow-lg py-1 pl-14">
+        <ul
+          id="categories-container"
+          class="flex gap-10 text-lg max-w-7xl mx-auto px-5 flex-wrap"
+        ></ul>
+      </nav>
+    </header>
+
+    <!-- new section start here -->
+    <main class="w-11/12 mx-auto mt-5">
+      <div id="newsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></div>
+    </main>
+
+    <script src="script/index.js"></script>
+  </body>
+</html>
